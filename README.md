@@ -14,6 +14,7 @@
 
   <p>
     <a href="#getting-started"><strong>Get started</strong></a> ·
+    <a href="https://pigeonstudios.co.uk/free/monday-to-discord/">Website</a> ·
     <a href="#rules">Rules</a> ·
     <a href="#deploying">Deploy</a> ·
     <a href="CHANGELOG.md">Changelog</a> ·
